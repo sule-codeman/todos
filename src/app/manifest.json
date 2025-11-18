@@ -1,0 +1,12 @@
+{
+  "name": "Todos",
+  "start_url": "/",
+  "display": "standalone",
+  "icons": [
+    {
+      "src": "icon-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
